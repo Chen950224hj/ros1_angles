@@ -10,9 +10,11 @@ pipeline {
         stage('Checkout') {
             steps {
                 dir('src/angles') {
+                    echo "start Delete"
                     sh '''
                     rm -rf *
                     '''
+                    echo "code Deleted"
                     checkout scm
                 }
             }
