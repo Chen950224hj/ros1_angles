@@ -1,1 +1,0 @@
-/home/puppy/catkin_ws/devel/.private/angles/share/angles/cmake/anglesConfig-version.cmake

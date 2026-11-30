@@ -1,8 +1,0 @@
-prefix=/home/puppy/catkin_ws/devel/.private/angles
-
-Name: angles
-Description: Description of angles
-Version: 1.9.14
-Cflags: -I/home/puppy/catkin_ws/src/angles/include
-Libs: -L${prefix}/lib 
-Requires: 
