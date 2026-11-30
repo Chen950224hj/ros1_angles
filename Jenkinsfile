@@ -10,6 +10,9 @@ pipeline {
         stage('Checkout') {
             steps {
                 dir('src/angles') {
+                    sh '''
+                    rm -rf *
+                    '''
                     checkout scm
                 }
             }
