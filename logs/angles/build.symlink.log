@@ -1,0 +1,4 @@
+Symlinking /home/puppy/catkin_ws/devel/share/angles/cmake/anglesConfig.cmake
+Symlinking /home/puppy/catkin_ws/devel/share/angles/cmake/anglesConfig-version.cmake
+Symlinking /home/puppy/catkin_ws/devel/lib/pkgconfig/angles.pc
+Symlinking /home/puppy/catkin_ws/devel/lib/python3/dist-packages/angles/__init__.py

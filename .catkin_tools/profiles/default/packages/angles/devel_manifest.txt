@@ -1,0 +1,5 @@
+angles
+/home/puppy/catkin_ws/devel/.private/angles/share/angles/cmake/anglesConfig.cmake /home/puppy/catkin_ws/devel/share/angles/cmake/anglesConfig.cmake
+/home/puppy/catkin_ws/devel/.private/angles/share/angles/cmake/anglesConfig-version.cmake /home/puppy/catkin_ws/devel/share/angles/cmake/anglesConfig-version.cmake
+/home/puppy/catkin_ws/devel/.private/angles/lib/pkgconfig/angles.pc /home/puppy/catkin_ws/devel/lib/pkgconfig/angles.pc
+/home/puppy/catkin_ws/devel/.private/angles/lib/python3/dist-packages/angles/__init__.py /home/puppy/catkin_ws/devel/lib/python3/dist-packages/angles/__init__.py

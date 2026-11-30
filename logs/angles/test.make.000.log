@@ -1,0 +1,36 @@
+[1m[30m-- run_tests.py: execute commands[0m[0m
+[1m[30m  "/usr/bin/cmake" -E make_directory /home/puppy/catkin_ws/build/angles/test_results/angles[0m[0m
+[1m[30m  /usr/bin/nosetests3 -P --process-timeout=60 /home/puppy/catkin_ws/src/angles/test/utest.py --with-xunit --xunit-file=/home/puppy/catkin_ws/build/angles/test_results/angles/nosetests-utest.py.xml[0m[0m
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+[1m[30m-- run_tests.py: execute commands[0m[0m
+[1m[30m  /home/puppy/catkin_ws/devel/.private/angles/lib/angles/utest --gtest_output=xml:/home/puppy/catkin_ws/build/angles/test_results/angles/gtest-utest.xml[0m[0m
+[0;32m[==========] [mRunning 9 tests from 1 test suite.
+[0;32m[----------] [mGlobal test environment set-up.
+[0;32m[----------] [m9 tests from Angles
+[0;32m[ RUN      ] [mAngles.shortestDistanceWithLimits
+[0;32m[       OK ] [mAngles.shortestDistanceWithLimits (0 ms)
+[0;32m[ RUN      ] [mAngles.shortestDistanceWithLargeLimits
+[0;32m[       OK ] [mAngles.shortestDistanceWithLargeLimits (0 ms)
+[0;32m[ RUN      ] [mAngles.from_degrees
+[0;32m[       OK ] [mAngles.from_degrees (0 ms)
+[0;32m[ RUN      ] [mAngles.to_degrees
+[0;32m[       OK ] [mAngles.to_degrees (0 ms)
+[0;32m[ RUN      ] [mAngles.normalize_angle_positive
+[0;32m[       OK ] [mAngles.normalize_angle_positive (0 ms)
+[0;32m[ RUN      ] [mAngles.normalize_angle
+[0;32m[       OK ] [mAngles.normalize_angle (0 ms)
+[0;32m[ RUN      ] [mAngles.shortest_angular_distance
+[0;32m[       OK ] [mAngles.shortest_angular_distance (0 ms)
+[0;32m[ RUN      ] [mAngles.two_pi_complement
+[0;32m[       OK ] [mAngles.two_pi_complement (0 ms)
+[0;32m[ RUN      ] [mAngles.find_min_max_delta
+[0;32m[       OK ] [mAngles.find_min_max_delta (0 ms)
+[0;32m[----------] [m9 tests from Angles (0 ms total)
+
+[0;32m[----------] [mGlobal test environment tear-down
+[0;32m[==========] [m9 tests from 1 test suite ran. (0 ms total)
+[0;32m[  PASSED  ] [m9 tests.
