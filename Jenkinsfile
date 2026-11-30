@@ -6,7 +6,7 @@ pipeline {
 
         stage('Check Environment') {
             steps {
-                sh '''
+                sh '''#!/bin/bash
                     source /opt/ros/noetic/setup.bash
                     echo "ROS environment:"
                     echo $ROS_DISTRO
@@ -18,7 +18,7 @@ pipeline {
 
         stage('Build ROS') {
             steps {
-                sh '''
+                sh '''#!/bin/bash
                     source /opt/ros/noetic/setup.bash
                     catkin init
 		    catkin build
