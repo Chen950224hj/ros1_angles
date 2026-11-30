@@ -25,7 +25,7 @@ pipeline {
                 cd "$WORKSPACE"
 
                 # 清除旧的构建配置和构建产物
-                // rm -rf build devel install logs .catkin_tools
+                rm -rf build devel install logs .catkin_tools
 
                 # 初始化 Jenkins 自己的工作空间
                 catkin init
