@@ -23,10 +23,9 @@ pipeline {
         stage('Build ROS') {
             steps {
                 sh '''#!/bin/bash
-                echo "当前用户：$(whoami)"
-                echo "HOME=$HOME"
-                echo "USER=$USER"
                 set -e
+                export HOME="$WORKSPACE/.home"
+                mkdir -p "$HOME"
 
                 source /opt/ros/noetic/setup.bash
 
@@ -48,6 +47,8 @@ pipeline {
             steps {
                 sh '''#!/bin/bash
                 set -e
+                export HOME="$WORKSPACE/.home"
+                mkdir -p "$HOME"
 
                 source /opt/ros/noetic/setup.bash
 
