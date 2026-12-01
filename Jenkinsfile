@@ -3,6 +3,7 @@ pipeline {
     agent {
         docker {
             image 'osrf/ros:noetic-desktop-full-focal'
+            args "--entrypoint=''"
         }
     }
 
