@@ -23,6 +23,9 @@ pipeline {
         stage('Build ROS') {
             steps {
                 sh '''#!/bin/bash
+                echo "当前用户：$(whoami)"
+                echo "HOME=$HOME"
+                echo "USER=$USER"
                 set -e
 
                 source /opt/ros/noetic/setup.bash
